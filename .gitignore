@@ -245,6 +245,7 @@ __pycache__/
 # Data
 data/raw/*
 data/processed/*
+!data/raw
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
