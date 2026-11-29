@@ -2,13 +2,13 @@
 This is for predicting which first-time buyers in a Brazilian e-commerce dataset will make a repeat purchase within 120 days.
 
 
-# Predicting Repeat Purchase Behavior of First-Time Buyers (Olist)
+# Exploring the data science life cycle through the use of the Brazilian E-Commerce Public Dataset  (Olist)
 
 Data Science course project — E-Commerce & Customer Intelligence track.
 
 ## Problem
-Predict which first-time buyers in the Olist Brazilian e-commerce dataset
-will make a repeat purchase within 120 days.
+Are cities outside of Brazil's major metro areas valuable enough to justify spending on advertising, or should they concentrate on only the major metro areas?
+
 
 ## Dataset
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
