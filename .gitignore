@@ -234,3 +234,25 @@ models/
 # Reports Output
 reports/figures/*.png
 reports/figures/*.pdf
+
+# Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models
+*.pkl
+*.joblib
+models/
+
+# OS
+.DS_Store
+Thumbs.db
