@@ -10,9 +10,6 @@ Data Science course project — E-Commerce & Customer Intelligence track.
 <<<<<<< Updated upstream
 Are cities outside of Brazil's major metro areas valuable enough to justify spending on advertising, or should they concentrate on only the major metro areas?
 
-=======
-Are cities outside of Brazil's major metro areas valuable enough to justify spending on advertisin gor should they concentrate on only the major metro areas?
->>>>>>> Stashed changes
 
 ## Dataset
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
