@@ -7,7 +7,6 @@ This is for predicting which first-time buyers in a Brazilian e-commerce dataset
 Data Science course project — E-Commerce & Customer Intelligence track.
 
 ## Problem
-<<<<<<< Updated upstream
 Are cities outside of Brazil's major metro areas valuable enough to justify spending on advertising, or should they concentrate on only the major metro areas?
 
 
